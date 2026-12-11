@@ -68,6 +68,7 @@ func (w word) round(i int) int {
 	x := i - m
 	// 三角数 Ln = L0 + n*(n+1)/2 ;
 	// 代入 N-1 轮 和 N 轮
+	// Refers: https://zh.wikipedia.org/zh-sg/%E4%B8%89%E8%A7%92%E5%BD%A2%E6%95%B8
 	return int((math.Sqrt(8*float64(x)+1) + 1) / 2)
 }
 
